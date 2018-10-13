@@ -25,5 +25,5 @@ Rate decimal,
 	PRIMARY KEY(course_id, Created_By)
 );
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/21.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/21.PNG)
 
