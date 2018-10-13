@@ -6,6 +6,13 @@ Name: Trinada Rajeswari Muppala, Class Id: 6
 
 ## PART II - SOLR
 
+Created core for superheros
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/1.JPG)
+
+Added fields from the superheros file and loaded data
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/2.JPG)
 
 
 
