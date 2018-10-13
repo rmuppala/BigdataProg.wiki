@@ -75,12 +75,12 @@ As Index added on course name can search course name like
 select course_name, created_by, thought_by , language from coursera where created_by = 'Johns Hopkins University’
 
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/22.PNG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/23.PNG)
 
 3.	Find out level of difficulty for Java courses  what is the criteria to pass that way user can decide which course to take
 
 select course_name, basic_info, level ,how_to_pass from coursera where course_name like '%Java%' ALLOW FILTERING;
 
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/23.PNG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/24.PNG)
 
