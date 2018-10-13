@@ -14,6 +14,11 @@ Added fields from the superheros file and loaded data
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/2.JPG)
 
+Queries:
+1.	Need heroes who has no Hair and publisher Marvel Comics by using  multi term query
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/m_t.JPG)
+
 
 
 ## PART III - cassandra
