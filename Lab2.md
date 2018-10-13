@@ -2,11 +2,16 @@ Name: Trinada Rajeswari Muppala, Class Id: 6
 
 ## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Lab2)
 
-## [Link to Hive report](https://github.com/Githubhari9966/Bigdata-Programming/wiki/Lab-Assignement-2)
+## PART I
+
+## [Hive report](https://github.com/Githubhari9966/Bigdata-Programming/wiki/Lab-Assignement-2)
 
 ## PART II - SOLR
 
 Created core for superheros
+
+## [Data](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/heroes_information.csv)
+
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/1.JPG)
 
