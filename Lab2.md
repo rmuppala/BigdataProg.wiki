@@ -1,7 +1,6 @@
 Name: Trinada Rajeswari Muppala, Class Id: 6
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2)
-
+## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Lab2
 
 
 ## PART III - cassandra
@@ -26,4 +25,5 @@ Rate decimal,
 	PRIMARY KEY(course_id, Created_By)
 );
 
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/21.JPG)
 
