@@ -69,7 +69,7 @@ Queries:
 ## PART III - cassandra
 User Case: Coursera provides multiple courses online. Each course got many details and multiple users try learn from Coursera. Provide the courses user looking for by the topic or whether courses offered by universities or companies, how difficult is the course for the user to decide based on his current skill set if he/she can do the course
 
-## [Data used for SOLR](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/heroes_information.csv)
+## [Data used for Coursera usecase](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/heroes_information.csv)
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/coursera.csv)
 
