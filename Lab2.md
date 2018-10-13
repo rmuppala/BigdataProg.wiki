@@ -33,27 +33,26 @@ Data is loaded through the command:
 **load data local inpath '/home/cloudera/Downloads/heroes_information.csv' into table superheros;**
 
 Where are the screenshots for the quereis:
-
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q1.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/hive_q1.JPG)
 
 ![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q2.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q3.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/hive_q3.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q4.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/hive_q4.JPG)
 
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q5.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive//hive_q5.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive%20_q6.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/hive%20_q6.JPG)
 
-https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q7.JPG
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive//hive_q7.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q8.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/hive_q8.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q9.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/hive_q9.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/hive_q10.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/hive_q10.JPG)
 
 
 
