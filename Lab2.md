@@ -19,6 +19,44 @@ Queries:
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/m_t.JPG)
 
+2. Find all the heors who got yellow or blue eyes for audition – used OR operator
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/q_or.JPG)
+
+
+3. Skin color not provided for the heors
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/3_q.JPG)
+
+ 4.	Same Height and Weight -99.0
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/4_q.JPG)
+
+ 5.	Fuzzy search
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/5_q.JPG)
+
+ 6.	Find Marvel Comics with Alignment bad
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/6_q.JPG)
+
+ 7.	Find out all the Female and sort by Publisher
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/7_q.JPG)
+
+8.  Find who got hair Blond and weight 90
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/8_q.JPG)
+
+ 9.	Find Race Android order by Height desc
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/9_q.JPG)
+
+ 10.	Publisher : WildStorm
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/solr/10_q.JPG)
+
+
 
 
 ## PART III - cassandra
