@@ -12,7 +12,8 @@ it gives the easy data summarization  and ad-hoc query analysis on large volume 
 
 hive supports primitive and complex data types. 
 
-![](https://github.com/rmuppala/BigdataProg/tree/master/Lab2/hive/primitive.JPG)
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/primitive.JPG)
 
 in the given data sets used superheros data set:
 
