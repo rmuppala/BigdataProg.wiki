@@ -27,3 +27,60 @@ Rate decimal,
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/21.PNG)
 
+Created data for courses related to Data Science and Java :
+
+Introduction to Data Science in Python
+What is Data Science?
+SQL for Data Science
+HTML, CSS, and Javascript for Web Developers
+Java Programming: Solving Problems with Software
+
+Import the data using:
+
+COPY coursera (course_id,Course_Name,About_Course,Created_By,Thought_by,Basic_Info,Level,Language,How_to_pass,Rate) FROM 'coursera.csv' WITH HEADER=True AND DELIMITER='|';
+
+
+Create Index for course_name and About_course :
+
+
+CREATE CUSTOM INDEX crname_index ON coursera(course_name) 
+USING 'org.apache.cassandra.index.sasi.SASIIndex' 
+WITH OPTIONS = {
+'mode': 'CONTAINS', 
+'analyzer_class': 'org.apache.cassandra.index.sasi.analyzer.NonTokenizingAnalyzer', 
+'case_sensitive': 'false'};
+
+
+CREATE CUSTOM INDEX abt_course_index ON coursera(About_Course) 
+USING 'org.apache.cassandra.index.sasi.SASIIndex' 
+WITH OPTIONS = {
+'mode': 'CONTAINS', 
+'analyzer_class': 'org.apache.cassandra.index.sasi.analyzer.NonTokenizingAnalyzer', 
+'case_sensitive': 'false'};
+
+
+Queries:
+
+1.	Find out the course by the topic:
+
+select course_name, created_by, rate from coursera where course_name like '%Data Science%';
+
+As Index added on course name can search course name like
+
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/22.PNG)
+
+2.	Find out if the course is offered by Johns Hopkins University 
+
+select course_name, created_by, thought_by , language from coursera where created_by = 'Johns Hopkins University’
+
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/22.PNG)
+
+3.	Find out level of difficulty for Java courses  what is the criteria to pass that way user can decide which course to take
+
+select course_name, basic_info, level ,how_to_pass from coursera where course_name like '%Java%' ALLOW FILTERING;
+
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/Cassandra/23.PNG)
+
