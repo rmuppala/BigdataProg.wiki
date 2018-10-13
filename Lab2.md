@@ -2,7 +2,7 @@ Name: Trinada Rajeswari Muppala, Class Id: 6
 
 ## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Lab2)
 
-# [Link to Hive report](https://github.com/Githubhari9966/Bigdata-Programming/wiki/Lab-Assignement-2)
+## [Link to Hive report](https://github.com/Githubhari9966/Bigdata-Programming/wiki/Lab-Assignement-2)
 
 ## PART II - SOLR
 
