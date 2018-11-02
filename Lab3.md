@@ -19,15 +19,15 @@ Read each line split by “ “. Create forward users friends list and reverse l
 
 2. Group data by keys will each user and all his friends list
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/2.jpg)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/2.JPG)
 
 3. Create key value pair. Key as main user and each friend , values all the friends list. If main user id is less than her friend id then sort the ids, key value 2 ids will be in ascending order
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/3.jpg)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/3.JPG)
 
 4. Reduce results find out intersection of the fiends list to find out common friends
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/4.jpg)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/4.JPG)
 
 5. Common friends list out put
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/5.jpg)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Lab3/Documents/5.JPG)
 
