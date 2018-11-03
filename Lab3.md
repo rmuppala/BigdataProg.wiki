@@ -2,7 +2,7 @@ Name: Trinada Rajeswari Muppala, Class Id: 6
 
 Name: Hari Nagaraju Velivela, Class Id :12
 
-## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Lab3)
+## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Lab3/src/main/scala)
 
 https://github.com/Githubhari9966/Bigdata-Programming/wiki/Lab-assignment-3
 
