@@ -4,6 +4,8 @@ Name: Hari Nagaraju Velivela, Class Id :12
 
 ## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Lab3)
 
+https://github.com/Githubhari9966/Bigdata-Programming/wiki/Lab-assignment-3
+
 Part I - Find common friends for face book users
 1.	Input file is giving friends list as the following, but user 112 does not given 19 as his friends list. 
 
