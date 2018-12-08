@@ -26,3 +26,8 @@ Data after processing
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/data2.JPG)
 
 
+All the models split the data to 70% , 30% and build the models
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb1.JPG)
+
+
+
