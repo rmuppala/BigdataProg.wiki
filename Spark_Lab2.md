@@ -50,7 +50,7 @@ Precision, fMeasure , recall results :
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nbresults.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/Dc_results.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/DC_results.JPG)
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/rfresults.JPG)
 
