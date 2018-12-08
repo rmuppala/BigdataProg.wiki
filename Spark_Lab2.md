@@ -2,17 +2,19 @@ Name: Trinada Rajeswari Muppala, Class Id: 6
 
 Name: Trinadha Muppala, Hari Nagaraju Velivela, Class Id 6,12
 
-## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Lab2)
+## [Link to source code](https://github.com/rmuppala/BigdataProg/wiki/Spark_Lab2)
 
-## PART I
+## PART 2
 
-## 1.Hive
+## Machine learning models
 
+2. Use Absence data and build Naïve model, Decision Tree , Random Forest :
 
-Hive provides the best infrastructure to store and retrieve the information withe the query execution.
-it gives the easy data summarization  and ad-hoc query analysis on large volume of data. Hive is mainly designed to perform the data warehousing tasks.
+Preprocessing Data :
+Absence data is ; delimited with response of absence, month, day , no of hours absence
+We would like to use number of absence and build classification model
+Preprocessed the data classified if number of hours < 4 label 0, 4-40 label – 1 , above 40 – 2
 
-hive supports primitive and complex data types. 
 
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/primitive.JPG)
