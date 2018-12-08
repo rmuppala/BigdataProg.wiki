@@ -20,7 +20,7 @@ Preprocessed the data classified if number of hours < 4 label 0, 4-40 label – 
 
 Data before processing
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/data1.jpg)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/data1.JPG)
 
 Data after processing
-![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/data2.jpg)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/data2.JPG)
