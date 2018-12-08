@@ -55,5 +55,15 @@ Precision, fMeasure , recall results :
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/rfresults.JPG)
 
 
+Part III :
+Twitter streaming find out word counts: 
+
+Twitter streaming takes the credentials from twitter4j.properties
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/tw1.JPG)
+
+Finding word counts from each tweet from twitter streaming
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/tw2.JPG)
 
 
