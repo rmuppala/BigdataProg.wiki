@@ -40,11 +40,20 @@ Random Forest model and test , create confusion matrix and find accuracy
 
 b. Report the Confusion matrix, Accuracy based on FMeasure, Precision & Recall for all the algorithms
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/Naivecon.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/NaiveCon.JPG)
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/dccon.JPG)
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/rfcon.JPG)
+
+Precision, fMeasure , recall results :
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nbresults.JPG)
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/Dc_results.JPG)
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/rfresults.JPG)
+
 
 
 
