@@ -29,7 +29,6 @@ Data after processing
 All the models split the data to 70% , 30% and build the models
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb1.JPG)
 
-
 Build Naïve Bayes model and test , create confusion matrix and find accuracy
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb2.JPG)
 
@@ -38,3 +37,14 @@ Build Decision Tree model and test , create confusion matrix and find accuracy
 
 Random Forest model and test , create confusion matrix and find accuracy
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/rf1.JPG)
+
+b. Report the Confusion matrix, Accuracy based on FMeasure, Precision & Recall for all the algorithms
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/Naivecon.JPG)
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/dccon.JPG)
+
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/rfcon.JPG)
+
+
+
