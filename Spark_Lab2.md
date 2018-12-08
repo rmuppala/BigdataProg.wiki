@@ -30,4 +30,7 @@ All the models split the data to 70% , 30% and build the models
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb1.JPG)
 
 
+Build Naïve Bayes model and test , create confusion matrix and find accuracy
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb2.JPG)
 
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb1.JPG)
