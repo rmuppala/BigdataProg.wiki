@@ -24,3 +24,5 @@ Data before processing
 
 Data after processing
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/data2.JPG)
+
+
