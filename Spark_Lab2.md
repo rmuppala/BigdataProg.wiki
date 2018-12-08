@@ -16,5 +16,4 @@ We would like to use number of absence and build classification model
 Preprocessed the data classified if number of hours < 4 label 0, 4-40 label – 1 , above 40 – 2
 
 
-
-![](https://github.com/rmuppala/BigdataProg/blob/master/Lab2/hive/primitive.JPG)
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/pr.jpg)
