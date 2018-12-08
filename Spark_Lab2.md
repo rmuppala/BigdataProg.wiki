@@ -2,7 +2,7 @@ Name: Trinada Rajeswari Muppala, Class Id: 6
 
 Name: Trinadha Muppala, Hari Nagaraju Velivela, Class Id 6,12
 
-## [Link to source code](https://github.com/rmuppala/BigdataProg/wiki/Spark_Lab2)
+## [Link to source code](https://github.com/rmuppala/BigdataProg/tree/master/Spark_lab2)
 
 ## PART 2
 
