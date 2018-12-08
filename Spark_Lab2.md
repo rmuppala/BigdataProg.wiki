@@ -33,4 +33,8 @@ All the models split the data to 70% , 30% and build the models
 Build Naïve Bayes model and test , create confusion matrix and find accuracy
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb2.JPG)
 
-![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/nb1.JPG)
+Build Decision Tree model and test , create confusion matrix and find accuracy
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/dc1.JPG)
+
+Random Forest model and test , create confusion matrix and find accuracy
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/rf1.JPG)
