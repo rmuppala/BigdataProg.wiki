@@ -66,4 +66,6 @@ Finding word counts from each tweet from twitter streaming
 
 ![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/tw2.JPG)
 
+No of words from the tweet results :
 
+![](https://github.com/rmuppala/BigdataProg/blob/master/Spark_lab2/Documentation/tw_nowords.JPG)
